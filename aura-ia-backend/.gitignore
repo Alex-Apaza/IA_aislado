@@ -1,0 +1,8 @@
+# Ignorar archivos de entorno en cualquier subcarpeta
+.env
+.env.local
+*.env
+
+# Ignorar dependencias pesadas
+**/node_modules/
+**/dist/
